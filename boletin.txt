@@ -1,0 +1,15 @@
+
+INFORME METEOROLÓGICO AUTOMATIZADO
+PUERTO AYORA,EC
+TRANSMITIDO POR GABSYS, CANAL VEINTIUNO
+EMISIÓN: 13:52 HORAS, HORA LOCAL
+FECHA: 22 DE OCTOBER DE 2025
+
+CONDICIONES ACTUALES
+Temperatura: 22 grados Celsius.
+Cielo: muy nuboso.
+Viento: 2.68 metros por segundo.
+Humedad relativa: 91 por ciento.
+Presión atmosférica: 1011 hPa.
+
+FIN DEL INFORME
